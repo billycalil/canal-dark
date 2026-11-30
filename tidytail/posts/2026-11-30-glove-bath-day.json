@@ -1,0 +1,19 @@
+{
+  "produto": "tidytail-deshedding-glove",
+  "post": {
+    "img": 1,
+    "headline": "Bath day just became deshedding day",
+    "sub": "Deshedding Glove · works wet or dry"
+  },
+  "reel": {
+    "slides": [
+      {"img": 1, "text": "Stop fighting with the brush at bath time"},
+      {"img": 3, "text": "Slip on the glove. Works wet or dry."},
+      {"img": 5, "text": "Loose fur comes off while you lather"},
+      {"img": 3, "text": "Soft rubber tips, gentle on sensitive skin"},
+      {"img": 1, "text": "$14.99. Free US shipping."}
+    ],
+    "cta": "Tap the link in bio",
+    "end_img": 1
+  }
+}
