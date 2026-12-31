@@ -362,7 +362,7 @@ def captions(img, text, lt, hook=False, fade=1.0):
     lines, sp = layout(od, words, fnt, W - 160)
     lh = int(size * 1.32)
     block = lh * len(lines)
-    y = (400 if hook else 1560) - block / 2
+    y = 345 if hook else 375
     if not hook:
         od.rounded_rectangle([50, y - 45, W - 50, y + block + 35], radius=40, fill=(10, 6, 18, int(150 * fade)))
     shown = (lt - LEAD) / WORD_T
@@ -389,8 +389,8 @@ def chrome(img, t, total):
     d.rectangle([0, 0, int(W * t / total), 12], fill=GOLD)
     f = F(FB, 34)
     w = d.textlength(CANAL, font=f)
-    d.text(((W - w) / 2 + 2, 92), CANAL, font=f, fill=(0, 0, 0))
-    d.text(((W - w) / 2, 90), CANAL, font=f, fill=(255, 240, 215))
+    d.text(((W - w) / 2 + 2, 232), CANAL, font=f, fill=(0, 0, 0))
+    d.text(((W - w) / 2, 230), CANAL, font=f, fill=(255, 240, 215))
 
 
 # ------------------------------------------------------------------ montagem
